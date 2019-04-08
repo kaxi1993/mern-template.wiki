@@ -31,3 +31,6 @@ npm install
 
 npm start
 ```
+
+## License
+**mern-template** is released under the MIT License.
