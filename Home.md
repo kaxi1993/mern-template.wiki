@@ -3,7 +3,11 @@
 [![npm version](https://badge.fury.io/js/mern-template.svg)](https://badge.fury.io/js/mern-template)
 [![npm](https://img.shields.io/npm/dt/mern-template.svg?maxAge=2592000)](https://www.npmjs.com/package/mern-template)
 
-**mern-temlate** is a cli tool for generating MERN boilerplate
+**mern-temlate** is a cli tool for generating isomorphic and modular mongo, express, react and node web app. 
+
+***
+
+![alt text](http://kaxi1993.github.io/images/mern-template.gif)
 
 ## Installation
 ```bash
