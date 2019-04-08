@@ -33,4 +33,6 @@ npm start
 ```
 
 ## License
-**mern-template** is released under the MIT License.
+Copyright (c) 2019 Lasha Kakhidze. This code is released under the [MIT](https://github.com/kaxi1993/mern-template/blob/master/LICENSE) License.
+
+***
