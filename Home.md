@@ -9,8 +9,8 @@
 ![alt text](http://kaxi1993.github.io/images/npm/mern-template/todo.gif)
 
 ## Table of contents
-* [Installation](installation)
-* [Run project](run-project)
+* [Installation](#installation)
+* [Run project](#run-project)
 
 ### Installation
 ```bash
