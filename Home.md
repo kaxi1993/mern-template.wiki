@@ -3,11 +3,12 @@
 [![npm version](https://badge.fury.io/js/mern-template.svg)](https://badge.fury.io/js/mern-template)
 [![npm](https://img.shields.io/npm/dt/mern-template.svg?maxAge=2592000)](https://www.npmjs.com/package/mern-template)
 
-**mern-temlate** is a cli tool for generating isomorphic and modular mongo, express, react and node web app. 
+**mern-temlate** is a cli tool for generating isomorphic and modular mongo, express, react and node web app.
 
+See full documentation [here](https://github.com/kaxi1993/mern-template/wiki)
 ***
 
-![alt text](http://kaxi1993.github.io/images/mern-template.gif)
+![alt text](http://kaxi1993.github.io/images/npm/mern-template/todo.gif)
 
 ## Installation
 ```bash
@@ -18,7 +19,6 @@ or
 
 ```bash
 npm install mern-template -g
-
 mern-template my-app
 ```
 
@@ -26,10 +26,15 @@ mern-template my-app
 
 ```bash
 cd my-app
-
 npm install
-
 npm start
+```
+
+or
+
+```bash
+cd my-app
+docker-compose up
 ```
 
 ## License
