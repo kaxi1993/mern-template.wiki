@@ -74,6 +74,33 @@ client folder contains `react` code. I use [redux](https://redux.js.org/) and [r
 ### public
 public folder contains static assets.
 
+### server
+
+server side code has following structure:
+
+```
+|__ server
+    |__ auth
+    |__ tasks
+    |__ users
+    |.. app.js
+    |.. db.js
+    |.. routes.js
+```
+
+and each module looks like this:
+
+```
+|__ tasks
+    |__ __tests__
+    |.. index.js
+    |.. task-controller.js
+    |.. task-model.js
+    |.. task-validation.js
+```
+
+I use [jest](https://jestjs.io/) for testing, [joi](https://www.npmjs.com/package/joi) for validation, [passport-jwt](https://www.npmjs.com/package/passport-jwt) for authentication, [mongoose](https://mongoosejs.com/) driver for mongodb and [signale](https://www.npmjs.com/package/signale) for logging.
+
 
 ## License
 Copyright (c) 2019 Lasha Kakhidze. This code is released under the [MIT](https://github.com/kaxi1993/mern-template/blob/master/LICENSE) license.
