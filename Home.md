@@ -3,18 +3,19 @@
 [![npm version](https://badge.fury.io/js/mern-template.svg)](https://badge.fury.io/js/mern-template)
 [![npm](https://img.shields.io/npm/dt/mern-template.svg?maxAge=2592000)](https://www.npmjs.com/package/mern-template)
 
-**mern-temlate** is a cli tool for generating isomorphic and modular mongo, express, react and node web app. The project is based on the best practices and popular tools. This is not just a simple starter that generates only the folder structure, but a real example of production ready todo list web application.
+**mern-temlate** is a cli tool for generating isomorphic and modular mongo, express, react and node web app. The project is based on the best practices and popular tools. This is not just a simple starter which generates folder structure only, but a real example of production ready todolist web application.
 
 ## Table of contents
 * [Visualization](#visualization)
 * [Installation](#installation)
 * [Run project](#run-project)
+* [File structure](#file-structure)
 
 
-### Visualization
+## Visualization
 ![alt text](http://kaxi1993.github.io/images/npm/mern-template/todo.gif)
 
-### Installation
+## Installation
 ```bash
 npx mern-template my-app
 ```
@@ -26,7 +27,7 @@ npm install mern-template -g
 mern-template my-app
 ```
 
-### Run project
+## Run Project
 
 ```bash
 cd my-app
@@ -41,7 +42,7 @@ cd my-app
 docker-compose up
 ```
 
-### File Structure
+## File Structure
 ```
 |__ bin
 |__ client
@@ -60,7 +61,13 @@ docker-compose up
 |.. webpack.prod.js
 ```
 
-### License
+### bin
+bin folder contains file named `www` from where we start express server and connect to mongodb
+
+### config
+I use [dotenv](https://github.com/motdotla/dotenv) to load environment variables. If NODE_ENV is development or test, environment variables are loaded from `config/.development` and `config/.test` files relatively. In production it is better to enter all your app environment variables from console. It isn't good idea to upload environment variables on github.
+
+## License
 Copyright (c) 2019 Lasha Kakhidze. This code is released under the [MIT](https://github.com/kaxi1993/mern-template/blob/master/LICENSE) license.
 
 ***
