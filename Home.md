@@ -5,12 +5,14 @@
 
 **mern-temlate** is a cli tool for generating isomorphic and modular mongo, express, react and node web app. The project is based on the best practices and popular tools. This is not just a simple starter which generates folder structure only, but a real example of production ready todolist web application.
 
-## Visualization
-![alt text](http://kaxi1993.github.io/images/npm/mern-template/todo.gif)
-
 ## Table of contents
+* [Visualization](#visualization)
 * [Installation](#installation)
 * [Run project](#run-project)
+
+
+### Visualization
+![alt text](http://kaxi1993.github.io/images/npm/mern-template/todo.gif)
 
 ### Installation
 ```bash
@@ -39,7 +41,16 @@ cd my-app
 docker-compose up
 ```
 
-## License
+### File Structure
+|-- bin<br/>
+|-- client<br/>
+|-- config<br/>
+|-- public<br/>
+|-- server<br/>
+
+**bin**
+
+### License
 Copyright (c) 2019 Lasha Kakhidze. This code is released under the [MIT](https://github.com/kaxi1993/mern-template/blob/master/LICENSE) license.
 
 ***
